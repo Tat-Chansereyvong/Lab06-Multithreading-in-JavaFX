@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ProgressBar?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="662.0" prefWidth="1069.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="multithread.PrimaryController">
+   <children>
+      <Text fill="#ff8438" layoutX="387.0" layoutY="47.0" strokeType="OUTSIDE" strokeWidth="0.0" text="JavaFX Multithreading Lab">
+         <font>
+            <Font name="System Bold" size="25.0" />
+         </font>
+      </Text>
+      <Text fill="DEEPSKYBLUE" layoutX="34.0" layoutY="125.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Prime Numbers">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Text>
+      <TextField fx:id="primeLowerBoundField" layoutX="33.0" layoutY="178.0" prefHeight="25.0" prefWidth="450.0" />
+      <Text layoutX="34.0" layoutY="165.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Lower bound">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Text>
+      <Text layoutX="33.0" layoutY="232.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Upper bound">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Text>
+      <TextField fx:id="primeUpperBoundField" layoutX="33.0" layoutY="247.0" prefHeight="25.0" prefWidth="450.0" />
+      <Button fx:id="primeGenerateButton" onAction="#handlePrimeGenerate" layoutX="34.0" layoutY="292.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="150.0" text="Generate prime numbers" textFill="DEEPSKYBLUE" />
+      <TextArea fx:id="primeTextArea" layoutX="34.0" layoutY="338.0" prefHeight="228.0" prefWidth="450.0" promptText="Prime numbers" />
+      <ProgressBar fx:id="primeProgressBar" layoutX="33.0" layoutY="599.0" prefHeight="24.0" prefWidth="450.0" progress="0.0" />
+      <Text fill="DEEPSKYBLUE" layoutX="582.0" layoutY="127.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Fibonacci Sequence">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Text>
+      <TextField fx:id="fibLowerBoundField" layoutX="583.0" layoutY="178.0" prefHeight="25.0" prefWidth="450.0" />
+      <Text layoutX="584.0" layoutY="165.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Lower bound">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Text>
+      <Text layoutX="583.0" layoutY="232.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Upper bound">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Text>
+      <TextField fx:id="fibUpperBoundField" layoutX="583.0" layoutY="247.0" prefHeight="25.0" prefWidth="450.0" />
+      <TextArea fx:id="fibTextArea" layoutX="584.0" layoutY="338.0" prefHeight="228.0" prefWidth="450.0" promptText="Fibonacci numbers" />
+      <ProgressBar fx:id="fibProgressBar" layoutX="583.0" layoutY="600.0" prefHeight="24.0" prefWidth="450.0" progress="0.0" />
+      <Button fx:id="primePauseButton" onAction="#handlePrimePause" layoutX="198.0" layoutY="292.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="58.0" text="Pause" textFill="DEEPSKYBLUE" />
+      <Button fx:id="primeResumeButton" onAction="#handlePrimeResume" layoutX="269.0" layoutY="292.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="69.0" text="Resume" textFill="DEEPSKYBLUE" />
+      <Button fx:id="primeResetButton" onAction="#handlePrimeReset" layoutX="425.0" layoutY="292.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="58.0" text="Reset" textFill="RED" />
+      <Button fx:id="primeStopButton" onAction="#handlePrimeStop" layoutX="353.0" layoutY="292.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="58.0" text="Stop" textFill="DEEPSKYBLUE" />
+      <Button fx:id="fibGenerateButton" onAction="#handleFibGenerate" layoutX="585.0" layoutY="292.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="150.0" text="Generate fibo numbers" textFill="DEEPSKYBLUE" />
+      <Button fx:id="fibPauseButton" onAction="#handleFibPause" layoutX="749.0" layoutY="292.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="58.0" text="Pause" textFill="DEEPSKYBLUE" />
+      <Button fx:id="fibResumeButton" onAction="#handleFibResume" layoutX="820.0" layoutY="292.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="69.0" text="Resume" textFill="DEEPSKYBLUE" />
+      <Button fx:id="fibResetButton" onAction="#handleFibReset" layoutX="976.0" layoutY="292.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="58.0" text="Reset" textFill="RED" />
+      <Button fx:id="fibStopButton" onAction="#handleFibStop" layoutX="904.0" layoutY="292.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="58.0" text="Stop" textFill="DEEPSKYBLUE" />
+   </children>
+</Pane>
